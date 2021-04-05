@@ -3,22 +3,22 @@ Welcome to the jsqubits wiki!
 jsqubits is a JavaScript library for quantum computation simulation.
 
 Website:
-http://davidbkemp.github.com/jsqubits/
+https://davidbkemp.github.com/jsqubits/
 
 The user manual:
-http://davidbkemp.github.com/jsqubits/jsqubitsManual.html
+https://davidbkemp.github.com/jsqubits/jsqubitsManual.html
 
 Try it out online using the jsqubits runner:
-http://davidbkemp.github.com/jsqubits/jsqubitsRunner.html
+https://davidbkemp.github.com/jsqubits/jsqubitsRunner.html
 
 If you are new to quantum programming, then it is highly recommended that you try reading
-[John Watrous' Quantum Information and Computation Lecture Notes](http://www.cs.uwaterloo.ca/~watrous/lecture-notes.html).
-You may also wish to try reading the (work in progress) [Introduction to Quantum Programming using jsqubits](http://davidbkemp.github.com/jsqubits/jsqubitsTutorial.html).
+[John Watrous' Quantum Information and Computation Lecture Notes](https://cs.uwaterloo.ca/~watrous/QC-notes/).
+You may also wish to try reading the (work in progress) [Introduction to Quantum Programming using jsqubits](https://davidbkemp.github.com/jsqubits/jsqubitsTutorial.html).
 
 Examples
 ---------
 Try pasting each of these examples into the
-[jsqbis runner](http://davidbkemp.github.com/jsqubits/jsqubitsRunner.html)
+[jsqbits runner](https://davidbkemp.github.com/jsqubits/jsqubitsRunner.html)
 and clicking the *run* button:
 
 * [Deutsch's Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Deutschs-Algorithm)

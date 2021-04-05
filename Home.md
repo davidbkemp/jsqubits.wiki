@@ -22,10 +22,10 @@ Try pasting each of these examples into the
 and clicking the *run* button:
 
 * [Deutsch's Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Deutschs-Algorithm)
-* [Deutsch-Jozsa's Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Deutsch-Jozsas Algorithm)
+* [Deutsch-Jozsa's Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Deutsch-Jozsa's-algorithm)
 * [Super Dense Coding](https://github.com/davidbkemp/jsqubits/wiki/Super-Dense-Coding)
 * [Quantum Teleportation](https://github.com/davidbkemp/jsqubits/wiki/Quantum-Teleportation)
 * [Bernstein-Vazirani Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Bernstein-Vazirani-Algorithm)
 * [Simple Search](https://github.com/davidbkemp/jsqubits/wiki/Simple-Search)
 * [Simon's Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Simons-Algorithm)
-* [Shor's Factoring Algorithm] (https://github.com/davidbkemp/jsqubits/wiki/Shor's-Factoring-Algorithm)
+* [Shor's Factoring Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Shor's-Factoring-Algorithm)

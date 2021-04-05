@@ -1,5 +1,5 @@
 Factor a number consisting of the product of two primes.
-See https://cs.uwaterloo.ca/~watrous/lecture-notes/519/11.pdf
+See https://cs.uwaterloo.ca/~watrous/QC-notes/QC-notes.11.pdf
 
 
 

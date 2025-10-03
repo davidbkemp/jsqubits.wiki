@@ -6,19 +6,19 @@ Website:
 https://davidbkemp.github.com/jsqubits/
 
 The user manual:
-https://davidbkemp.github.com/jsqubits/jsqubitsManual.html
+https://davidbkemp.github.io/jsqubits/jsqubitsManual.html
 
 Try it out online using the jsqubits runner:
-https://davidbkemp.github.com/jsqubits/jsqubitsRunner.html
+https://davidbkemp.github.io/jsqubits/jsqubitsRunner.html
 
 If you are new to quantum programming, then it is highly recommended that you try reading
 [John Watrous' Quantum Information and Computation Lecture Notes](https://cs.uwaterloo.ca/~watrous/QC-notes/).
-You may also wish to try reading the (work in progress) [Introduction to Quantum Programming using jsqubits](https://davidbkemp.github.com/jsqubits/jsqubitsTutorial.html).
+You may also wish to try reading the (work in progress) [Introduction to Quantum Programming using jsqubits](https://davidbkemp.github.io/jsqubits/jsqubitsTutorial.html).
 
 Examples
 ---------
 Try pasting each of these examples into the
-[jsqbits runner](https://davidbkemp.github.com/jsqubits/jsqubitsRunner.html)
+[jsqbits runner](https://davidbkemp.github.io/jsqubits/jsqubitsRunner.html)
 and clicking the *run* button:
 
 * [Deutsch's Algorithm](https://github.com/davidbkemp/jsqubits/wiki/Deutschs-Algorithm)
